@@ -1,0 +1,13 @@
+:root {
+  --bs-primary: #0D6EFD;
+  --bs-secondary: #6C757D;
+  --bs-success: #198754;
+  --bs-warning: #FFC107;
+  --bs-danger: #DC3545;
+  --bs-dark: #212529;
+  --bs-light: #F8F9FA;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
